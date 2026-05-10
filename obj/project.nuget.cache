@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "HcHTQ0ZdzcuiK0aFt9wzZU8d2u1Ki3yCmjaLBWDM6nyO4KzXagT/BSZ29t4fiLvPCrO5UDCUjvR94DKbZ5vVcQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Fransua\\OneDrive\\Escritorio\\Analisis\\WebAPI\\WebAPI\\WebAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Fransua\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.11.1\\microsoft.visualstudio.azure.containers.tools.targets.1.11.1.nupkg.sha512"
+  ],
+  "logs": []
+}
